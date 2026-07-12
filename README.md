@@ -4,4 +4,4 @@ This is a simple Next.js app that provides sentiment analysis (add a review or a
 
 ## Getting Started
 
-Create a `.env.local` file and add your [Together AI](https://together.ai/) API key. Then install dependencies with `npm install` and run the app with `npm run dev`.
+Create a `.env.local` file and add your [Together AI](https://togetherai.link/?utm_source=sentiment-analysis&utm_medium=referral&utm_campaign=example-app) API key. Then install dependencies with `npm install` and run the app with `npm run dev`.

@@ -65,7 +65,7 @@ export default function RootLayout({
             <Link
               className="font-medium underline underline-offset-2"
               target="_blank"
-              href="https://www.together.ai/"
+              href="https://togetherai.link/?utm_source=sentiment-analysis&utm_medium=referral&utm_campaign=example-app"
             >
               Together AI
             </Link>
